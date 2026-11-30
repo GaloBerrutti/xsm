@@ -1,0 +1,93 @@
+{
+ "semana": "2026-11-30",
+ "modo": "simulado",
+ "publicado_utc": "2026-11-30T00:16:55Z",
+ "corte_utc": "2026-11-30T00:16:00Z",
+ "inicio_utc": "2026-11-30T00:18:00Z",
+ "posiciones": [
+  {
+   "par": "EVAAUSDT",
+   "lado": "compra",
+   "peso": 0.08333333333333333,
+   "tipo": "orden",
+   "precio_lunes": 7.9086,
+   "limite": 6.3284
+  },
+  {
+   "par": "INJUSDT",
+   "lado": "compra",
+   "peso": 0.08333333333333333,
+   "tipo": "sigue"
+  },
+  {
+   "par": "LINKUSDT",
+   "lado": "compra",
+   "peso": 0.08333333333333333,
+   "tipo": "sigue"
+  },
+  {
+   "par": "LITUSDT",
+   "lado": "compra",
+   "peso": 0.08333333333333333,
+   "tipo": "orden",
+   "precio_lunes": 2.8599,
+   "limite": 2.7704
+  },
+  {
+   "par": "PIEVERSEUSDT",
+   "lado": "compra",
+   "peso": 0.08333333333333333,
+   "tipo": "orden",
+   "precio_lunes": 3.8277,
+   "limite": 3.5571
+  },
+  {
+   "par": "TAOUSDT",
+   "lado": "compra",
+   "peso": 0.08333333333333333,
+   "tipo": "orden",
+   "precio_lunes": 185.25,
+   "limite": 181.03
+  },
+  {
+   "par": "AKEUSDT",
+   "lado": "venta",
+   "peso": 0.08333333333333333,
+   "tipo": "sigue"
+  },
+  {
+   "par": "ENAUSDT",
+   "lado": "venta",
+   "peso": 0.08333333333333333,
+   "tipo": "sigue"
+  },
+  {
+   "par": "TRUMPUSDT",
+   "lado": "venta",
+   "peso": 0.08333333333333333,
+   "tipo": "sigue"
+  },
+  {
+   "par": "WLDUSDT",
+   "lado": "venta",
+   "peso": 0.08333333333333333,
+   "tipo": "sigue"
+  },
+  {
+   "par": "ZECUSDT",
+   "lado": "venta",
+   "peso": 0.08333333333333333,
+   "tipo": "orden",
+   "precio_lunes": 751.08,
+   "limite": 775.59
+  },
+  {
+   "par": "ZROUSDT",
+   "lado": "venta",
+   "peso": 0.08333333333333333,
+   "tipo": "orden",
+   "precio_lunes": 1.1374,
+   "limite": 1.1719
+  }
+ ]
+}
