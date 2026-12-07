@@ -1,0 +1,97 @@
+{
+ "semana": "2026-12-07",
+ "modo": "simulado",
+ "publicado_utc": "2026-12-07T00:17:52Z",
+ "corte_utc": "2026-12-07T00:17:00Z",
+ "inicio_utc": "2026-12-07T00:19:00Z",
+ "posiciones": [
+  {
+   "par": "ADAUSDT",
+   "lado": "compra",
+   "peso": 0.08333333333333333,
+   "tipo": "orden",
+   "precio_lunes": 0.1289,
+   "limite": 0.1259
+  },
+  {
+   "par": "BTWUSDT",
+   "lado": "compra",
+   "peso": 0.08333333333333333,
+   "tipo": "orden",
+   "precio_lunes": 2.597,
+   "limite": 2.3772
+  },
+  {
+   "par": "HYPEUSDT",
+   "lado": "compra",
+   "peso": 0.08333333333333333,
+   "tipo": "orden",
+   "precio_lunes": 62.421,
+   "limite": 61.053
+  },
+  {
+   "par": "LINKUSDT",
+   "lado": "compra",
+   "peso": 0.08333333333333333,
+   "tipo": "sigue"
+  },
+  {
+   "par": "NEARUSDT",
+   "lado": "compra",
+   "peso": 0.08333333333333333,
+   "tipo": "orden",
+   "precio_lunes": 2.882,
+   "limite": 2.794
+  },
+  {
+   "par": "PIEVERSEUSDT",
+   "lado": "compra",
+   "peso": 0.08333333333333333,
+   "tipo": "sigue"
+  },
+  {
+   "par": "AKEUSDT",
+   "lado": "venta",
+   "peso": 0.08333333333333333,
+   "tipo": "sigue"
+  },
+  {
+   "par": "BTCUSDT",
+   "lado": "venta",
+   "peso": 0.08333333333333333,
+   "tipo": "orden",
+   "precio_lunes": 46405.8,
+   "limite": 47428.3
+  },
+  {
+   "par": "ENAUSDT",
+   "lado": "venta",
+   "peso": 0.08333333333333333,
+   "tipo": "sigue"
+  },
+  {
+   "par": "EVAAUSDT",
+   "lado": "venta",
+   "peso": 0.08333333333333333,
+   "tipo": "orden",
+   "precio_lunes": 0.4706,
+   "limite": 0.664
+  },
+  {
+   "par": "UNIUSDT",
+   "lado": "venta",
+   "peso": 0.08333333333333333,
+   "tipo": "orden",
+   "precio_lunes": 4.003,
+   "limite": 4.13
+  },
+  {
+   "par": "XMRUSDT",
+   "lado": "venta",
+   "peso": 0.08333333333333333,
+   "tipo": "orden",
+   "precio_lunes": 298.5,
+   "limite": 311.01
+  }
+ ]
+}
