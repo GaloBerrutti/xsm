@@ -1,0 +1,91 @@
+{
+ "semana": "2026-12-14",
+ "modo": "simulado",
+ "publicado_utc": "2026-12-14T00:15:21Z",
+ "corte_utc": "2026-12-14T00:15:00Z",
+ "inicio_utc": "2026-12-14T00:17:00Z",
+ "posiciones": [
+  {
+   "par": "1000PEPEUSDT",
+   "lado": "compra",
+   "peso": 0.08333333333333333,
+   "tipo": "orden",
+   "precio_lunes": 0.003622,
+   "limite": 0.003522
+  },
+  {
+   "par": "BTWUSDT",
+   "lado": "compra",
+   "peso": 0.08333333333333333,
+   "tipo": "sigue"
+  },
+  {
+   "par": "HYPEUSDT",
+   "lado": "compra",
+   "peso": 0.08333333333333333,
+   "tipo": "sigue"
+  },
+  {
+   "par": "LTCUSDT",
+   "lado": "compra",
+   "peso": 0.08333333333333333,
+   "tipo": "orden",
+   "precio_lunes": 40.0,
+   "limite": 39.03
+  },
+  {
+   "par": "PIEVERSEUSDT",
+   "lado": "compra",
+   "peso": 0.08333333333333333,
+   "tipo": "sigue"
+  },
+  {
+   "par": "VVVUSDT",
+   "lado": "compra",
+   "peso": 0.08333333333333333,
+   "tipo": "orden",
+   "precio_lunes": 23.416,
+   "limite": 22.576
+  },
+  {
+   "par": "AKEUSDT",
+   "lado": "venta",
+   "peso": 0.08333333333333333,
+   "tipo": "sigue"
+  },
+  {
+   "par": "BTCUSDT",
+   "lado": "venta",
+   "peso": 0.08333333333333333,
+   "tipo": "sigue"
+  },
+  {
+   "par": "EVAAUSDT",
+   "lado": "venta",
+   "peso": 0.08333333333333333,
+   "tipo": "sigue"
+  },
+  {
+   "par": "INJUSDT",
+   "lado": "venta",
+   "peso": 0.08333333333333333,
+   "tipo": "orden",
+   "precio_lunes": 4.852,
+   "limite": 5.002
+  },
+  {
+   "par": "ONDOUSDT",
+   "lado": "venta",
+   "peso": 0.08333333333333333,
+   "tipo": "orden",
+   "precio_lunes": 0.2133,
+   "limite": 0.2175
+  },
+  {
+   "par": "XMRUSDT",
+   "lado": "venta",
+   "peso": 0.08333333333333333,
+   "tipo": "sigue"
+  }
+ ]
+}
